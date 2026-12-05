@@ -4,19 +4,19 @@ pipeline {
     stages {
         stage('Terraform Init') {
             steps {
-                    bat 'terraform init'
+                    sh 'terraform init'
                 }
             }
 
         stage('Terraform Plan') {
             steps {
-                bat 'terraform plan'
+                sh 'terraform plan'
                 }
             }
 
         stage('Terraform Apply') {
             steps {
-                   bat 'terraform apply'
+                   sh 'terraform apply'
                 }
         }
     }
