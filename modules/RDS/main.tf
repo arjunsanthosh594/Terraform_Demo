@@ -1,13 +1,13 @@
 resource "aws_db_instance" "website2" {
- engine = var.engine
- instance_class = var.instance_class
- username = var.username 
- password = var.password
- allocated_storage = var.allocated_storage
- skip_final_snapshot = var.skip_final_snapshot
+  engine              = var.engine
+  instance_class      = var.instance_class
+  username            = var.username
+  password            = var.password
+  allocated_storage   = var.allocated_storage
+  skip_final_snapshot = var.skip_final_snapshot
 
- db_subnet_group_name = aws_db_subnet_group.rds_subnet.name
- vpc_security_group_ids = [aws_security_group.rds_sg.id]
+  db_subnet_group_name   = aws_db_subnet_group.rds_subnet.name
+  vpc_security_group_ids = [aws_security_group.rds_sg.id]
 }
 
 # RDS Security Group

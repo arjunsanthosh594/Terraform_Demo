@@ -1,51 +1,51 @@
 variable "region" {
-  type = string 
+  type = string
 }
 
 #ec2
 variable "ami" {
- type = string 
+  type = string
 }
 
 variable "instance_type" {
- type = string 
+  type = string
 }
 
 variable "instance_name" {
- type = string 
+  type = string
 }
 
 variable "key_name" {
- type = string 
+  type = string
 }
 
 #S3
 variable "bucket" {
- type = string 
+  type = string
 }
 
 #RDS
 variable "engine" {
- type = string 
+  type = string
 }
 
 variable "username" {
- type = string 
+  type = string
 }
 
 variable "password" {
- type = string 
+  type = string
 }
 
 variable "instance_class" {
- type = string 
+  type = string
 }
 
 variable "allocated_storage" {
- type = string 
+  type = string
 }
 
 variable "skip_final_snapshot" {
- type = bool
+  type = bool
 }
 

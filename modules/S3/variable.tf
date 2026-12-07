@@ -1,5 +1,5 @@
 variable "bucket" {
- description = "s3 bucket" 
- type = string
+  description = "s3 bucket"
+  type        = string
 }
 

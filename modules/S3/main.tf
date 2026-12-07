@@ -1,6 +1,6 @@
 resource "aws_s3_bucket" "website3" {
   bucket = var.bucket
-} 
+}
 
 # IAM ROLE
 resource "aws_iam_role" "ec2_role" {
