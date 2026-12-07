@@ -18,7 +18,7 @@ pipeline {
             steps {
                 withCredentials([
                     [$class: 'AmazonWebServicesCredentialsBinding',
-                     credentialsId: 'aws-terraform'],
+                     credentialsId: 'aws-terraform-credentials'],
                     string(credentialsId: 'rds-db-password',
                            variable: 'TF_VAR_db_password')
                 ]) {
@@ -38,7 +38,7 @@ pipeline {
             steps {
                 withCredentials([
                     [$class: 'AmazonWebServicesCredentialsBinding',
-                     credentialsId: 'aws-terraform'],
+                     credentialsId: 'aws-terraform-credentials'],
                     string(credentialsId: 'rds-db-password',
                            variable: 'TF_VAR_db_password')
                 ]) {
@@ -58,7 +58,7 @@ pipeline {
             steps {
                 withCredentials([
                     [$class: 'AmazonWebServicesCredentialsBinding',
-                     credentialsId: 'aws-terraform'],
+                     credentialsId: 'aws-terraform-credentials'],
                     string(credentialsId: 'rds-db-password',
                            variable: 'TF_VAR_db_password')
                 ]) {
