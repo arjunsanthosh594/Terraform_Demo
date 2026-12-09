@@ -2,7 +2,7 @@
 region        = "ap-south-1"
 ami           = "ami-02f853b31ccb5871f"
 instance_type = "t3.micro"
-key_name      = "website"
+key_name      = "website-new"
 instance_name = "new_website"
 
 #AWS RDS / MYSQL
