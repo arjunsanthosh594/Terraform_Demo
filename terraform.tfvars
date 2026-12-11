@@ -14,4 +14,4 @@ allocated_storage   = 20
 skip_final_snapshot = true
 
 #S3 BUCKET
-bucket = "arjun-terraform-s3-2026-demo-03"
+bucket = "arjun-terraform-s3-2026-demo-04"
